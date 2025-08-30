@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from "react-router-dom";
 import SectionWrapper from './SectionWrapper'
 import "../assets/css/present.css";
 function Present() {
@@ -16,20 +17,27 @@ function Present() {
           <div className="gift-bottom"></div>
           <div id="raffle-red" className="entry raffle raffle-1">
             <div className="no-scale">
-              <span className="ticket-text">Free<br/>Pedicure</span>
+              <span className="ticket-text">萬事勝意</span>
             </div>
           </div>
           <div id="raffle-red" className="entry raffle raffle-2">
             <div className="no-scale">
-              <span className="ticket-text">Free<br/>Massage</span>
+              <span className="ticket-text">順遂無憂</span>
             </div>
           </div>
           <div id="raffle-red" className="entry raffle raffle-3">
             <div className="no-scale">
-              <span className="ticket-text">Free<br/>Dinner</span>
+              <span className="ticket-text">平安喜樂</span>
             </div>
           </div>
         </label>
+        <div className="flex justify-center mt-4 mb-10 relative z-10">
+          <Link to="/">
+            <p className="px-7 py-3 bg-customBlue text-white rounded-full hover:bg-blue-600 font-medium text-base text-center shadow-lg">
+              再看一遍
+            </p>
+          </Link>
+      </div>
       </div>
     </SectionWrapper>
   )
